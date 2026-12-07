@@ -23,24 +23,19 @@ Uses JDBC to establish a connection between the Java application and MySQL datab
 ## 📂 Project Structure
 
 reservasihotel-inheritance/
-│
-├── libraries/
-│   ├── mysql-connector-j-8.2.0.jar
-│   └── sqlitejdbc-v053.jar
-│
-├── reservasihotel/
-│   ├── Fasilitas.java
-│   ├── Main.java
-│   ├── Tamu.java
-│   ├── dataTamu.java
-│   ├── koneksi.java
-│   ├── tipeTamu.java
-│   ├── package.bluej
-│   └── *.ctxt
-│
-├── reservasi.sql
-├── .gitattributes
-└── README.md
+• libraries/
+  - mysql-connector-j-8.2.0.jar
+  - qlitejdbc-v053.jar
+• reservasihotel/
+  - Fasilitas.java
+  - Main.java
+  - Tamu.java
+  - dataTamu.java
+  - koneksi.java
+  - tipeTamu.java
+  - package.bluej
+• reservasi.sql
+• README.md
 
 ## 🗄️ Database
 The project includes an SQL file (`reservasi.sql`) for the database setup.
